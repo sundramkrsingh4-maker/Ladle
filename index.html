@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090c"><title>PHOENIX CBSE HUB</title>
+<style>
+:root{--bg:#08090c;--panel:#111216;--panel2:#191a20;--gold:#d8b76a;--gold2:#f0d99a;--silver:#c7cbd2;--muted:#969ba5;--line:#303139;--white:#f2f1ed}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% -12%,#29251c 0,transparent 38%),radial-gradient(ellipse at 0% 40%,#17181d 0,transparent 42%),var(--bg);color:var(--white);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit}.wrap{max-width:1100px;margin:auto;padding:22px 16px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.top-actions{display:flex;align-items:center;justify-content:flex-end;gap:9px;flex-wrap:wrap}.social-link{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid rgba(216,183,106,.42);border-radius:999px;background:linear-gradient(145deg,#1b1b20,#101115);color:var(--gold2);text-decoration:none;font-size:12px;font-weight:750;letter-spacing:.025em;box-shadow:inset 0 1px 0 #ffffff0a,0 5px 16px #0003;transition:border-color .18s,transform .18s,box-shadow .18s}.social-link:hover{border-color:var(--gold);transform:translateY(-1px);box-shadow:0 0 0 3px #d8b76a18,0 8px 22px #0006}.social-mark{display:grid;place-items:center;width:19px;height:19px;border:1px solid #d8b76a88;border-radius:6px;font-size:14px;line-height:1}.brand{font-size:12px;letter-spacing:.24em;color:var(--gold2);font-weight:800}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 11px;color:var(--silver);font-size:12px;background:#101115}.hero{padding:52px 0 28px}.eyebrow{color:var(--gold);letter-spacing:.2em;font-size:11px;font-weight:800}.hero h1{font-size:clamp(34px,7vw,66px);line-height:1.02;letter-spacing:-.045em;margin:12px 0}.hero h1 span{color:var(--gold2)}.hero p{color:var(--muted);max-width:650px;margin:14px 0 24px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:600px}.stat,.subject,.chapter{background:linear-gradient(145deg,#191a1f,#101115);border:1px solid var(--line);border-radius:16px}.stat{padding:14px}.stat b{display:block;color:var(--gold2);font-size:24px}.stat small{color:var(--silver)}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.search{flex:1;min-width:210px;background:#101115;border:1px solid var(--line);color:var(--white);padding:13px 15px;border-radius:12px;font:inherit;outline:none}.search:focus{border-color:var(--gold)}select{background:#101115;border:1px solid var(--line);color:var(--white);padding:12px;border-radius:12px;font:inherit}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:30px 0 13px}.sectionhead h2{font-size:20px;margin:0;color:var(--silver)}.muted{color:var(--muted);font-size:13px}.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.subject{padding:15px;text-align:left;color:var(--white);cursor:pointer;transition:.18s}.subject:hover,.subject.active{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 5px 22px #0008}.subject strong{display:block;font-size:14px}.subject small{color:var(--muted)}.chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:11px}.chapter{padding:15px;display:flex;flex-direction:column;gap:9px}.chapter h3{font-size:15px;margin:0;color:var(--white)}.chapter .meta{font-size:12px;color:var(--silver)}.actions{display:flex;gap:8px;align-items:center;margin-top:auto}.btn{display:inline-block;text-decoration:none;border:1px solid #806b3e;color:var(--gold2);padding:8px 11px;border-radius:9px;font-size:12px;font-weight:700;background:#17150f}.fav{margin-left:auto;background:none;border:0;color:var(--gold);font-size:19px;cursor:pointer}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:14px}.footer{border-top:1px solid var(--line);margin-top:38px;padding-top:20px;color:var(--muted);font-size:12px}.footer a{color:var(--gold2)}.notice{background:#141418;border-left:3px solid var(--gold);padding:12px 14px;border-radius:8px;color:var(--silver);font-size:12px;margin-top:18px}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}@media(max-width:520px){.hero{padding-top:38px}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:20px}.top{align-items:flex-start}.top-actions{width:100%;justify-content:flex-start}.pill{max-width:130px;text-align:center}.social-link{padding:7px 10px}}
+/* PHOENIX custom Night Ink dropdown menus */
+select[data-native-menu]{display:none!important}.menu-control{position:relative;min-width:154px;z-index:5}
+.menu-trigger{width:100%;min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:11px 14px;border:1px solid rgba(216,183,106,.38);border-radius:12px;background:linear-gradient(145deg,#1b1b20,#101115);color:var(--gold2);font:600 13px/1.3 system-ui,-apple-system,Segoe UI,sans-serif;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff0a,0 5px 16px #0003;transition:border-color .18s,box-shadow .18s,transform .18s}
+.menu-trigger:hover,.menu-trigger[aria-expanded="true"]{border-color:var(--gold);box-shadow:0 0 0 3px #d8b76a18,0 8px 24px #0006}.menu-trigger:active{transform:scale(.985)}
+.menu-trigger .menu-chevron{width:8px;height:8px;border-right:1.7px solid var(--gold);border-bottom:1.7px solid var(--gold);transform:rotate(45deg) translateY(-2px);transition:transform .18s;flex:none}
+.menu-trigger[aria-expanded="true"] .menu-chevron{transform:rotate(225deg) translate(-1px,-1px)}
+.menu-popup{position:absolute;top:calc(100% + 8px);right:0;left:0;min-width:100%;padding:6px;border:1px solid rgba(216,183,106,.42);border-radius:14px;background:linear-gradient(155deg,#202026,#111216 72%);box-shadow:0 16px 38px #000b,inset 0 1px 0 #ffffff0b;z-index:50;display:none;max-height:260px;overflow:auto;backdrop-filter:blur(18px)}
+.menu-popup.open{display:block;animation:menuReveal .14s ease-out}@keyframes menuReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
+.menu-option{display:flex;align-items:center;width:100%;min-height:39px;padding:9px 11px;border:0;border-radius:8px;background:transparent;color:var(--silver);font:500 13px/1.35 system-ui,-apple-system,Segoe UI,sans-serif;text-align:left;cursor:pointer;transition:background .15s,color .15s}
+.menu-option:hover,.menu-option:focus-visible{background:#d8b76a18;color:var(--gold2);outline:none}.menu-option[aria-selected="true"]{background:linear-gradient(90deg,#d8b76a20,#d8b76a08);color:var(--gold2);font-weight:750}.menu-option[aria-selected="true"]::after{content:"✓";margin-left:auto;color:var(--gold);font-size:13px}
+@media(max-width:520px){.menu-control{flex:1;min-width:130px}.menu-trigger{min-height:44px;padding:10px 11px}.menu-popup{max-height:230px}}</style></head><body><main class="wrap">
+<div class="top"><div class="brand">🐦‍🔥 PHOENIX / LEARNING ARCHIVE</div><div class="top-actions"><a class="social-link" href="https://www.instagram.com/Sundram_kr._/" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram profile @Sundram_kr._"><span class="social-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span><span>INSTAGRAM&nbsp; · &nbsp;@Sundram_kr._</span><span aria-hidden="true">↗</span></a><div class="pill">CBSE • CLASS X • 2022–2026</div></div></div>
+<header class="hero"><div class="eyebrow">YOUR BOARD PREPARATION COMMAND CENTRE</div><h1>PHOENIX<br><span>CBSE HUB</span></h1><p>Chapter-wise board question papers and answer keys, organised by subject. Search a chapter, save favourites, and open the original PDF directly.</p>
+<div class="stats"><div class="stat"><b>5,132</b><small>Questions*</small></div><div class="stat"><b>113</b><small>Chapter papers*</small></div><div class="stat"><b>7</b><small>Subjects*</small></div></div></header>
+<div class="tools"><input id="search" class="search" placeholder="Search subject or chapter…" autocomplete="off"><div class="menu-control"><select id="sort" aria-label="Sort chapters" data-native-menu><option value="source">Source order</option><option value="az">A–Z</option><option value="count">Most questions</option></select><button type="button" class="menu-trigger" data-menu-trigger="sort" aria-haspopup="listbox" aria-expanded="false"><span data-menu-label>Source order</span><i class="menu-chevron"></i></button><div class="menu-popup" data-menu-popup="sort" role="listbox" aria-label="Sort chapters"></div></div><div class="menu-control"><select id="mode" aria-label="Show chapters" data-native-menu><option value="all">All chapters</option><option value="fav">Favourites</option></select><button type="button" class="menu-trigger" data-menu-trigger="mode" aria-haspopup="listbox" aria-expanded="false"><span data-menu-label>All chapters</span><i class="menu-chevron"></i></button><div class="menu-popup" data-menu-popup="mode" role="listbox" aria-label="Show chapters"></div></div></div>
+<div class="sectionhead"><h2>Choose subject</h2><span class="muted" id="subjectCount">7 subjects</span></div>
+<div class="tools" style="margin-top:0"><div class="menu-control" style="width:min(100%,360px)"><select id="subject" aria-label="Choose subject" data-native-menu><option value="All">All subjects</option><option value="Mathematics Standard">Mathematics Standard</option><option value="Science">Science</option><option value="Social Science">Social Science</option><option value="English Language &amp; Literature">English Language &amp; Literature</option><option value="Hindi Course B">Hindi Course B</option><option value="Artificial Intelligence">Artificial Intelligence</option><option value="Introduction to Financial Markets">Introduction to Financial Markets</option></select><button type="button" class="menu-trigger" data-menu-trigger="subject" aria-haspopup="listbox" aria-expanded="false"><span data-menu-label>All subjects</span><i class="menu-chevron"></i></button><div class="menu-popup" data-menu-popup="subject" role="listbox" aria-label="Choose subject"></div></div></div>
+<div class="sectionhead"><h2 id="chapterHeading">Chapter library</h2><span class="muted" id="chapterCount">Loading source index…</span></div><div class="chapters" id="chapters"><div class="empty">Connecting to the public source repository…</div></div>
+
+
+<footer class="footer"><strong style="color:var(--silver)">PHOENIX CBSE HUB</strong><br><span>Built for focused board preparation.</span></footer>
+</main>
+<script>
+const OWNER="cbse-free-resources",REPO="grade-10-CBSE-board-questions-2022-2026-by-chapter",REF="f05d53ac961a31e4131791f49fda8d7faae72a61";
+const known=["Mathematics Standard","Science","Social Science","English Language & Literature","Hindi Course B","Artificial Intelligence","Introduction to Financial Markets"];
+const emoji={"Mathematics Standard":"∑","Science":"⚗","Social Science":"🌍","English Language & Literature":"A","Hindi Course B":"अ","Artificial Intelligence":"✦","Introduction to Financial Markets":"₹"};
+function readFavourites(){
+ try{
+  const raw=localStorage.getItem("phoenix-favs");
+  const saved=raw?JSON.parse(raw):[];
+  return new Set(Array.isArray(saved)?saved.filter(value=>typeof value==="string"):[]);
+ }catch(error){
+  console.warn("Phoenix favourites could not be read; starting with an empty in-memory list.",error);
+  return new Set();
+ }
+}
+function persistFavourites(){
+ try{localStorage.setItem("phoenix-favs",JSON.stringify([...favs]));return true;}
+ catch(error){console.warn("Phoenix favourites could not be saved in this browser.",error);return false;}
+}
+function escapeHTML(value){
+ return String(value).replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+}
+let papers=[],active="All",favs=readFavourites();
+const $=id=>document.getElementById(id);
+function encodeRepoPath(path){return path.split("/").map(encodeURIComponent).join("/");}
+function parsePaper(path){
+ const parts=path.split("/"),subject=parts[0],file=parts[parts.length-1];
+ if(!known.includes(subject)||!file.toLowerCase().endsWith(".pdf"))return null;
+ const title=file.replace(/\.pdf$/i,"").replace(/\s*\(\d+\s+questions?\)$/i,"").replace(/[_-]+/g," ").replace(/\s+/g," ").trim();
+ const m=file.match(/\((\d+)\s+questions?\)\.pdf$/i);
+ // Actual repository filename omits the question mark; keep the README display title.
+ const actualPath=path.replace(/\?(?=\s*\(\d+\s+questions?\)\.pdf$)/i,"");
+ const encoded=encodeRepoPath(actualPath);
+ return{
+  id:actualPath,subject,title,count:m?Number(m[1]):null,
+  url:"https://raw.githubusercontent.com/"+OWNER+"/"+REPO+"/"+REF+"/"+encoded,
+ };
+}
+function render(){
+ const q=$("search").value.toLowerCase().trim(),mode=$("mode").value,sort=$("sort").value;
+ $("subjectCount").textContent=known.length+" subjects";$("subject").value=active;
+ const subjectLabel=document.querySelector('[data-menu-trigger="subject"] [data-menu-label]');
+ if(subjectLabel)subjectLabel.textContent=active==="All"?"All subjects":active;
+ let list=papers.filter(p=>(active==="All"||p.subject===active)&&(mode!=="fav"||favs.has(p.id))&&(!q||(p.subject+" "+p.title).toLowerCase().includes(q)));
+ if(sort==="az")list.sort((a,b)=>a.title.localeCompare(b.title));
+ if(sort==="count")list.sort((a,b)=>(b.count||0)-(a.count||0));
+ $("chapterHeading").textContent=active==="All"?"Chapter library":active;
+ $("chapterCount").textContent=list.length+" papers shown";
+ $("chapters").innerHTML=list.length?list.map(p=>'<article class="chapter"><div class="meta">'+escapeHTML(p.subject)+'</div><h3>'+escapeHTML(p.title)+'</h3><div class="meta">'+(p.count?p.count+" questions • ":"")+"Question paper + answer key (PDF)"+'</div><div class="actions"><a class="btn" href="'+escapeHTML(p.url)+'" target="_blank" rel="noopener noreferrer">Open PDF ↗</a><button class="fav" data-fav="'+encodeURIComponent(p.id)+'" aria-label="'+(favs.has(p.id)?"Remove from favourites":"Save favourite")+'">'+(favs.has(p.id)?"★":"☆")+'</button></div></article>').join(""):'<div class="empty">No matching papers. Try another search or filter.</div>';
+}
+$("subject").addEventListener("input",()=>{active=$("subject").value;render();});$("chapters").addEventListener("click",e=>{let b=e.target.closest("[data-fav]");if(b){let id=decodeURIComponent(b.dataset.fav);favs.has(id)?favs.delete(id):favs.add(id);persistFavourites();render();}});["search","sort","mode"].forEach(id=>$(id).addEventListener("input",render));
+function setupNightInkMenus(){const close=()=>document.querySelectorAll(".menu-popup.open").forEach(p=>{p.classList.remove("open");document.querySelector('[data-menu-trigger="'+p.dataset.menuPopup+'"]')?.setAttribute("aria-expanded","false");});["subject","sort","mode"].forEach(id=>{const s=$(id),t=document.querySelector('[data-menu-trigger="'+id+'"]'),p=document.querySelector('[data-menu-popup="'+id+'"]'),l=t.querySelector("[data-menu-label]");const refresh=()=>{l.textContent=s.options[s.selectedIndex].textContent;p.querySelectorAll(".menu-option").forEach(o=>o.setAttribute("aria-selected",String(o.dataset.value===s.value)));};Array.from(s.options).forEach(opt=>{const b=document.createElement("button");b.type="button";b.className="menu-option";b.setAttribute("role","option");b.dataset.value=opt.value;b.textContent=opt.textContent;b.addEventListener("click",()=>{s.value=opt.value;s.dispatchEvent(new Event("input",{bubbles:true}));refresh();close();t.focus();});p.appendChild(b);});t.addEventListener("click",()=>{const opening=!p.classList.contains("open");close();if(opening){p.classList.add("open");t.setAttribute("aria-expanded","true");}});t.addEventListener("keydown",e=>{if(["ArrowDown","Enter"," "].includes(e.key)){e.preventDefault();close();p.classList.add("open");t.setAttribute("aria-expanded","true");p.querySelector(".menu-option")?.focus();}});p.addEventListener("keydown",e=>{const a=[...p.querySelectorAll(".menu-option")],i=a.indexOf(document.activeElement);if(e.key==="Escape"){close();t.focus();}else if(e.key==="ArrowDown"){e.preventDefault();a[Math.min(i+1,a.length-1)]?.focus();}else if(e.key==="ArrowUp"){e.preventDefault();a[Math.max(i-1,0)]?.focus();}});s.addEventListener("input",refresh);refresh();});document.addEventListener("click",e=>{if(!e.target.closest(".menu-control"))close();});document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});}setupNightInkMenus();
+async function load(){
+ try{
+  const url="https://raw.githubusercontent.com/"+OWNER+"/"+REPO+"/"+REF+"/README.md";
+  const response=await fetch(url,{cache:"no-store"});
+  if(!response.ok)throw Error("Source README unavailable ("+response.status+")");
+  const readme=await response.text();
+  let current="";
+  const parsed=[];
+  for(const line of readme.split(/\r?\n/)){
+   const heading=line.match(/^###\s+(.+?)\s*$/);
+   if(heading){current=known.includes(heading[1])?heading[1]:"";continue;}
+   if(!current||!line.startsWith("- "))continue;
+   const entry=line.slice(2).trim();
+   const count=entry.match(/\((\d+)\s+questions?\)$/i);
+   if(!count)continue;
+   const path=current+"/"+entry+".pdf";
+   const paper=parsePaper(path);
+   if(paper){paper.count=Number(count[1]);parsed.push(paper);}
+  }
+  papers=parsed;
+  if(!papers.length)throw Error("The source README loaded, but no chapter entries were recognised.");
+  render();
+ }catch(e){
+  const message=document.createElement("div");
+  message.className="empty";
+  message.innerHTML="Could not load the chapter index. Check your connection and reload the page. <br><small>"+escapeHTML(e&&e.message?e.message:"Unknown source error")+"</small>";
+  $("chapters").replaceChildren(message);
+  $("chapterCount").textContent="Source unavailable";
+ }
+}
+load();
+// PDFs open directly from their original source URLs; source provenance is retained.\n</script>
+</body></html>
